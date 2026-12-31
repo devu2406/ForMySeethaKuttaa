@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>For My Seetha Kuttaa ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="sky"></canvas>
+
+    <!-- Background Music -->
+    <audio id="music" autoplay loop preload="auto">
+        <source
+            src="./assets/love-me-like-you-do.mp3"
+            type="audio/mpeg">
+    </audio>
+
+    <button id="sound" class="sound">
+        ♫ Music
+    </button>
+
+    <main>
+
+        <!-- PAGE 1: WELCOME -->
+
+        <section class="page active" id="welcome">
+
+            <div class="moon"></div>
+
+            <small>
+                A LITTLE SURPRISE, JUST FOR YOU
+            </small>
+
+            <h1>
+                Helloo<br>
+                Seetha Kuttaa... ♡
+            </h1>
+
+            <p>
+                Before we begin another year of
+                annoying each other...
+            </p>
+
+            <button onclick="start()">
+                Open your surprise ♡
+            </button>
+
+        </section>
+
+
+        <!-- PAGE 2: SECRET PASSCODE -->
+
+        <section class="page" id="lock">
+
+            <div class="lockcard">
+
+                <div class="bear">
+                    🧸♡🧸
+                </div>
+
+                <h2>
+                    Only my Kuttaa can enter!
+                </h2>
+
+                <p>
+                    Enter our secret passcode
+                </p>
+
+                <div id="dots" aria-live="polite">
+                    ○ ○ ○ ○
+                </div>
+
+                <div class="keys" id="keys"></div>
+
+                <p id="hint">
+                    Hint: A special day in March ♡
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PAGE 3: ENVELOPE -->
+
+        <section class="page" id="envelope">
+
+            <small>
+                SOMETHING FROM MY HEART
+            </small>
+
+            <h2>
+                For you, Kuttaa ♡
+            </h2>
+
+            <button
+                class="envelope"
+                id="env"
+                aria-label="Open sealed envelope">
+
+                <span class="paper">
+                    To Mr. Seetharam H. ♡
+                </span>
+
+                <span class="front"></span>
+
+                <span class="flap"></span>
+
+                <span class="seal">♡</span>
+
+            </button>
+
+            <p>
+                Tap the wax seal to open your letter
+            </p>
+
+        </section>
+
+
+        <!-- PAGE 4: LOVE LETTER -->
+
+        <section class="page" id="letter">
+
+            <article>
+
+                <h2>
+                    To Mr. Seetharam H.,
+                </h2>
+
+                <p>
+                    Another year is ending, and out of
+                    all the nonsense tat happened this yr,
+                    you being a part of it may hav made
+                    it a little lighter.
+                </p>
+
+                <p>
+                    From crying to ragebaiting,
+                    hitting to roasting, teasing to
+                    tickling, and atlast, being my
+                    forever grl bestie... and yeah,
+                    yeah, ofc, my boyfrnd too.
+                </p>
+
+                <p>
+                    Thank you for always being my headache,
+                    for somehow always making me smile,
+                    and for being my comfort person
+                    in every stupid thg.
+                </p>
+
+                <p>
+                    Don't need a perfect year,
+                    just another yr with you.
+                </p>
+
+                <p>
+                    In 2027 and all the years tat follow...
+                    I hope we keep choosing each other.
+                </p>
+
+                <h2>
+                    I LOVE YOU, Kuttaa. ♡
+                </h2>
+
+                <p class="sign">
+                    Forever yours,<br>
+                    Your fav headache.
+                </p>
+
+                <button onclick="celebrate()">
+                    Oii Kuttaa... there's still more! ♡
+                </button>
+
+            </article>
+
+        </section>
+
+
+        <!-- PAGE 5: HAPPY NEW YEAR -->
+
+        <section class="page" id="final">
+
+            <small>
+                TO ANOTHER YEAR OF US
+            </small>
+
+            <h1 class="gold">
+                Happy New Year
+                <span>2027</span>
+            </h1>
+
+            <h2>
+                My Seetha Kuttaa ♡
+            </h2>
+
+            <p>
+                New year. Same idiots.<br>
+                More love. More chaos. More us.
+            </p>
+
+            <p>
+                Unfortunately, you're stuck
+                with me for another year.
+            </p>
+
+            <small>
+                Tap anywhere for more fireworks ✨
+            </small>
+
+            <button onclick="show('welcome')">
+                Relive our surprise ♡
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
